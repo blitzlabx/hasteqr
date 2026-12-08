@@ -1,4 +1,5 @@
 # Haste QR
+[![Build & Release APKs](https://github.com/blitzlabx/hasteqr/actions/workflows/android-build.yml/badge.svg)](https://github.com/blitzlabx/hasteqr/actions/workflows/android-build.yml)
 
 Fast, privacy-first QR code scanner built in native Kotlin and Jetpack Compose by **Blitz** ([@blitzlabx](https://github.com/blitzlabx)).
 
