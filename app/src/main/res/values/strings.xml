@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">Haste QR</string>
+    <string name="brand_name">Haste</string>
+    <string name="splash_tagline">Scan. Go. Faster.</string>
+    <string name="splash_by_prefix">by </string>
+    <string name="splash_by_brand">Blitz</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1_prefix">Scan QR Codes\nwith </string>
+    <string name="onboarding_title_1_accent">Ease</string>
+    <string name="onboarding_subtitle_1">Haste lets you scan QR codes\ninstantly and securely.</string>
+    <string name="onboarding_title_2_prefix">Open &amp; Copy\nin </string>
+    <string name="onboarding_title_2_accent">One Tap</string>
+    <string name="onboarding_subtitle_2">Launch verified links, copy text,\nor rescan without missing a beat.</string>
+    <string name="onboarding_title_3_prefix">Smart Local\n</string>
+    <string name="onboarding_title_3_accent">History</string>
+    <string name="onboarding_subtitle_3">Every scan stays organized\nprivately on your device.</string>
+    <string name="onboarding_cta_get_started">Get Started</string>
+    <string name="onboarding_skip">Skip</string>
+
+    <!-- Navigation -->
+    <string name="nav_scan">Scan</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Scan Screen -->
+    <string name="scan_hint_point_camera">Point your camera\nat a QR code</string>
+    <string name="scan_torch_cd">Toggle flashlight</string>
+    <string name="scan_gallery_cd">Scan QR code from gallery</string>
+    <string name="scan_gallery_not_found">No QR code found in the selected image.</string>
+    <string name="scan_gallery_error">Could not read the selected image.</string>
+    <string name="scan_camera_permission_title">Camera Access Needed</string>
+    <string name="scan_camera_permission_desc">Allow camera access to scan QR codes in real time, or pick an image from your gallery.</string>
+    <string name="scan_camera_permission_denied_desc">Camera permission is disabled. Enable it in Settings to scan live, or scan any QR photo from your gallery.</string>
+    <string name="scan_grant_camera">Enable Camera</string>
+    <string name="scan_open_app_settings">Open Settings</string>
+    <string name="scan_pick_from_gallery">Scan from Gallery</string>
+
+    <!-- Result Screen -->
+    <string name="result_title">Scan Successful</string>
+    <string name="result_subtitle">Here\'s what we found:</string>
+    <string name="result_open_link">Open Link</string>
+    <string name="result_search_text">Search Web</string>
+    <string name="result_call_number">Call Number</string>
+    <string name="result_send_email">Send Email</string>
+    <string name="result_copy_link">Copy Link</string>
+    <string name="result_copy_text">Copy Content</string>
+    <string name="result_copied">Copied to Clipboard</string>
+    <string name="result_scan_again">Scan Again</string>
+    <string name="result_back_to_history">Back to History</string>
+    <string name="result_delete_item">Delete Scan</string>
+    <string name="result_no_app_error">No app available to open this action.</string>
+    <string name="result_full_content_title">Scanned Content</string>
+    <string name="result_close">Close</string>
+
+    <!-- History Screen -->
+    <string name="history_title">History</string>
+    <string name="history_clear_cd">Clear scan history</string>
+    <string name="history_empty_title">No scans yet</string>
+    <string name="history_empty_subtitle">Scan a QR code with your camera or gallery and it will appear here.</string>
+    <string name="history_empty_cta">Start Scanning</string>
+    <string name="history_clear_dialog_title">Clear All History?</string>
+    <string name="history_clear_dialog_message">This will permanently remove all saved QR scans from your device.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear">Clear All</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_scanner">Scanner Experience</string>
+    <string name="settings_haptic_title">Haptic Feedback</string>
+    <string name="settings_haptic_desc">Vibrate when a QR code is detected</string>
+    <string name="settings_beep_title">Scan Sound</string>
+    <string name="settings_beep_desc">Play a crisp tone on successful scan</string>
+    <string name="settings_auto_copy_title">Auto-Copy Result</string>
+    <string name="settings_auto_copy_desc">Copy scanned content to clipboard automatically</string>
+    <string name="settings_auto_open_title">Auto-Open Web Links</string>
+    <string name="settings_auto_open_desc">Open verified https links immediately after scanning</string>
+    <string name="settings_section_privacy">Storage &amp; Privacy</string>
+    <string name="settings_save_history_title">Save Scan History</string>
+    <string name="settings_save_history_desc">Store scans locally on this device</string>
+    <string name="settings_clear_history_title">Clear Scan History</string>
+    <string name="settings_clear_history_count">%1$d saved items</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_privacy_note">100% on-device scanning. No cloud uploads or tracking.</string>
+    <string name="settings_version_label">Haste QR v1.0.0</string>
+</resources>
